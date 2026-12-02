@@ -3,6 +3,7 @@ package uebung;
 public class Schaltjahr {
 
 	public static void main(String[] args) {
+		System.out.println("I'm testing things out");
 		System.out.println("2000 war ein Schaltjahr: " + schaltjahrTest(2000));
 		System.out.println("1960 war ein Schaltjahr: " + schaltjahrTest(1960));
 		System.out.println("2025 war ein Schaltjahr: " + schaltjahrTest(2025));
